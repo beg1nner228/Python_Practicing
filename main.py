@@ -1,4 +1,4 @@
-# functions task --> lection 9 "Functions"
+# functions task --> Lecture 9 "Functions"
 # There is some tasks to power your understanding of functions
 #
 import sys
@@ -28,3 +28,39 @@ def print_order(customer_name, *args,**order_details):
     print(f"Customer Name: {customer_name} and Order Details: {order_details} and Total: {total}")
 
 print_order("Александр", 500, 1500, city="Киев", delivery="Priority")
+
+# Practice with objects
+
+class BankAccount:
+    """Do not forget to use the CapWords when you give the name to new class"""
+    bank_name = "PythonBank"
+
+    def __init__(self, holder_name, balance=0):
+        self.balance = balance
+        self.holder_name = holder_name
+
+    def __str__(self):
+        return f"The Balance Owner - {self.holder_name}. The Balance - {self.balance}"
+
+    def deposit(self, amount):
+        self.balance += amount
+    def withdraw(self, amount):
+        if self.balance < amount:
+            print(f"You don`t have enough money to withdraw. Your balance is only ${self.balance}")
+        else:
+            self.balance -= amount
+            print(f"The Operation was successful. You withdrawn ${amount}. Your balance is: {self.balance}")
+
+account1 = BankAccount("John", 1000)
+account2 = BankAccount("Rick", 620)
+account3 = BankAccount("Jamie", 500)
+print(account1.holder_name)
+print(account1.balance)
+print(account2.holder_name)
+print(account2.balance)
+print(account3.holder_name)
+print(account3.balance)
+print(account1.withdraw(1001), account2.withdraw(620), account3.withdraw(500))
+print(account1.balance, account2.balance, account3.balance)
+print(account1, "|", account2, "|", account3)
+
