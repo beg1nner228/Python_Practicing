@@ -29,7 +29,7 @@ def print_order(customer_name, *args,**order_details):
 
 print_order("Александр", 500, 1500, city="Киев", delivery="Priority")
 
-# Practice with objects
+# Practice with objects lecture 10 --->>>>
 
 class BankAccount:
     """Do not forget to use the CapWords when you give the name to new class"""
@@ -63,4 +63,29 @@ print(account3.balance)
 print(account1.withdraw(1001), account2.withdraw(620), account3.withdraw(500))
 print(account1.balance, account2.balance, account3.balance)
 print(account1, "|", account2, "|", account3)
+
+
+
+# Practice with objects methods lecture 11 --->>>>
+
+class Box:
+
+    def __new__(cls, *args, **kwargs):
+        return object.__new__(cls)
+
+    def __init__(self, item, item_count):
+        self.item = item
+        self.item_count = int(item_count)
+
+    def __add__(self, other):
+        self.item_count += other
+        return self
+
+    def __str__(self):
+        return f"""{self.item} - amount {self.item_count}"""
+
+
+new_box = Box("Toy", 1)
+new_box += 1
+print(new_box)
 
