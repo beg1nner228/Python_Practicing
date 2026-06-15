@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Anna",
+    "grades": [
+      4,
+      5,
+      5,
+      3
+    ],
+    "city": "Solothurn"
+  },
+  {
+    "name": "Bob",
+    "grades": [
+      2,
+      3,
+      3,
+      4
+    ],
+    "city": "Bern"
+  },
+  {
+    "name": "Charlie",
+    "grades": [
+      5,
+      4,
+      4,
+      5
+    ],
+    "city": "Zurich"
+  },
+  {
+    "name": "David",
+    "grades": [
+      3,
+      4,
+      2,
+      3,
+      5.0
+    ],
+    "city": "Basel"
+  },
+  {
+    "name": "Eva",
+    "grades": [
+      5,
+      5,
+      5,
+      4
+    ],
+    "city": "Geneva"
+  },
+  {
+    "name": "Peter",
+    "grades": [
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      1.0,
+      1.0
+    ],
+    "city": "Geneve"
+  }
+]
